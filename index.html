@@ -169,8 +169,18 @@
   .copyline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .copyline code { font-family: ui-monospace, Menlo, monospace; font-size: 0.88rem; user-select: all; overflow-wrap: anywhere; }
   .copy { font: inherit; font-size: 0.8rem; font-weight: 600; cursor: pointer; border: 1px solid var(--border); background: var(--bg); color: var(--blue-ink); padding: 2px 9px; }
-  .logo-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 28px; align-items: center; }
+  .logo-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 32px; align-items: start; }
   .logo-row img { height: 110px; width: auto; display: block; }
+  .logo-row img.logo-grid { height: auto; width: 300px; max-width: 100%; border-radius: 12px; border: 1px solid rgba(70,41,110,.15); align-self: start; }
+  .figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+  .fig { border-top: 2px solid var(--blue); padding: 14px 4px 4px; display: flex; flex-direction: column; gap: 8px; }
+  .fig strong { font-size: 2.2rem; line-height: 1; font-weight: 700; color: var(--blue-ink); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .fig span { font-size: .95rem; color: var(--muted); }
+  .fig a { font-size: .82rem; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; margin-top: auto; }
+  .fig-note { font-size: .8rem; color: var(--muted); margin-top: 12px; }
+  .numbers-link { margin-top: 18px; }
+  .numbers-link a { font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+  @media (max-width: 760px) { .figs { grid-template-columns: 1fr; } }
   .logo-versions { margin: 28px 0 0; max-width: 420px; }
   .logo-versions img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid rgba(70,41,110,.15); }
   .logo-versions figcaption { margin-top: 8px; font-size: .9rem; color: var(--muted); }
@@ -723,9 +733,6 @@
             <p>We are convinced that the most open discussions and natural professional collaborations occur with the bottom-up approach. Therefore, first, we plan to organise an initial participatory workshop to define the objectives and activities of the EECS WHEN. We will analyse the needs/expectations of academics regarding the EECS WHEN using professional moderation. This user-centred approach will address real challenges in the women’s research community. Within this event, we also plan to extend our core organising team by encouraging additional members to join. We will enable online access for all events for women who cannot participate in person but still need to benefit from the networking.</p>
             <p>Second, we plan a series of networking events featuring speakers renowned in the field of Computer Science and Engineering. The talks will be followed by networking events, which provide an opportunity for informal discussions.</p>
             <p>We are building this initiative with the support of the ERIC Fund (<a href="https://www.qmul.ac.uk/research/research-culture/funding-schemes/eric-projects/" target="_blank" rel="noopener">1st round 2023/24</a> &amp; <a href="https://www.qmul.ac.uk/research/research-culture/funding-schemes/eric-projects2/" target="_blank" rel="noopener">2nd round 2024/25</a>) and <a href="https://www.qmul.ac.uk/research/research-culture/funding-schemes/" target="_blank" rel="noopener">ERICA fund</a> (2026/27) as a pilot project, which can potentially develop further. In the future, EECS WHEN plans to expand its functions to include additional support for early-career academics and women mentorship programs for students.</p>
-            <h2 style="margin-top:40px">Why it matters</h2>
-            <p>In the UK, women earned 27.9% of computing degrees and 23.2% of engineering and technology degrees in 2024/25 (<a href="https://wise.theiet.org/resources-and-impact/research-and-statistics/higher-education-statistics-20242025/" target="_blank" rel="noopener">HESA data via WISE</a>). Women are nearly half of all academic staff, yet only one professor in three is a woman (<a href="https://www.emilynordmann.com/post/2026-03-09-teaching-only/index.html" target="_blank" rel="noopener">HESA staff data 2024/25</a>), and in STEM only one in four (<a href="https://www.royalsociety.org/-/media/about-us/who-we-are/diversity/women-in-stem-hesa-data-analysis.pdf" target="_blank" rel="noopener">Royal Society, 2022/23</a>).</p>
-            <p>This is why WHEN supports women at every stage of their academic life, from their first degree to leadership roles.</p>
           </div>
         </div>
       </div>
@@ -753,16 +760,12 @@
       <div class="section">
         <h2>The logo</h2>
         <div class="logo-row">
-          <img src="media/img/9d155d03dfa4.png" alt="WHEN logo">
+          <img class="logo-grid" src="media/img/WHEN-logo-options.png" alt="The WHEN logo in six colour versions, violet, white, black, orange and grey">
           <div style="display:flex;flex-direction:column;gap:10px">
             <p>The logo reflects the values of diversity, equality, and community. The colour used is a dark violet with the value Hex: <span class="swatch" aria-hidden="true"></span>#46296E, RGB: (70, 41, 110), CMYK: (0.363, 0.627, 0, 0.568), used as the <a href="https://www.schemecolor.com/international-womens-day-color.php" target="_blank" rel="noopener">International Women's Day Color palette</a>. The logo uses the font <a href="https://velvetyne.fr/download/?font=compagnon" target="_blank" rel="noopener">Compagnon</a> by Juliette Duhé, Léa Pradine, Valentin Papon, Chloé Lozano, Sébastien Riollier (Velvetyne Type Foundry), which is a monospaced font listed on the <a href="https://www.design-research.be/by-womxn/" target="_blank" rel="noopener">Libre Fonts by Womxn</a> directory. The network icon has been adapted from <a href="https://thenounproject.com/icon/network-1571012/" target="_blank" rel="noopener">Network by Three Six Five from Noun Project</a> (CC BY 3.0). The logo has been featured on the <a href="https://velvetyne.fr/in-use/" target="_blank" rel="noopener">Velvetyne - in use</a> webpage.</p>
             <p>You can download the WHEN logo zip file, with the logo in bitmap (png) and vectorial formats (svg, ai), from our <a href="#resources">Resources</a> page.</p>
           </div>
         </div>
-        <figure class="logo-versions">
-          <img src="media/img/WHEN-logo-options.png" alt="The WHEN logo in six colour versions, violet, white, black, orange and grey" loading="lazy">
-          <figcaption>The WHEN logo in its different colour versions.</figcaption>
-        </figure>
       </div>
       <div class="section">
         <h2>The WHEN T-shirt</h2>
@@ -794,7 +797,7 @@
 
   <!-- STORIES -->
   <section class="view" id="view-stories" hidden>
-    <div class="band band-split"><div class="wrap"><div class="txt"><h1>Stories</h1><p>News, interviews and stories from the WHEN community and the women leading the way in STEM.</p></div><div class="slot w32" data-slot="band-stories" aria-hidden="true"></div></div></div>
+    <div class="band band-split"><div class="wrap"><div class="txt"><h1>Stories</h1><p>News, interviews and stories from the WHEN community and the women leading the way in STEM.</p></div><div class="slot w169" data-slot="band-stories" aria-hidden="true"></div></div></div>
     <div class="wrap">
       <div id="blog"></div>
       <div class="section" id="days">
@@ -860,6 +863,14 @@
           <a class="item" href="https://www.qmsu.org/groups/19291/" target="_blank" rel="noopener"><small>Students' Union</small><strong>Women of STEM</strong><span>The Queen Mary Students' Union society for women studying science, technology, engineering and maths.</span></a>
           <a class="item" href="https://www.qmul.ac.uk/human-resources/equality/protected-characteristics/sexualorientation/networks/qmout/" target="_blank" rel="noopener"><small>Staff network</small><strong>QMOUT</strong><span>Queen Mary's Lesbian, Gay, Bisexual and Transgender (LGBTQA+) staff network group.</span></a>
           <a class="item" href="https://www.youtube.com/@WHEN_in_science" target="_blank" rel="noopener"><small>WHEN</small><strong>WHEN on YouTube</strong><span>Our video interviews with women leading the fields in STEM.</span></a>
+        </div>
+      </div>
+      <div class="section">
+        <h2>Data on women in academia</h2>
+        <div class="res">
+          <a class="item" href="https://wise.theiet.org/resources-and-impact/research-and-statistics/higher-education-statistics-20242025/" target="_blank" rel="noopener"><small>WISE</small><strong>Higher Education Statistics 2024/25</strong><span>Women's representation in STEM degrees in the UK, based on HESA data.</span></a>
+          <a class="item" href="https://www.gov.uk/government/statistics/higher-education-staff-statistics-uk-2024-to-2025" target="_blank" rel="noopener"><small>HESA</small><strong>Higher Education Staff Statistics: UK, 2024/25</strong><span>Official statistics on staff in UK higher education, including gender and contract level.</span></a>
+          <a class="item" href="https://www.royalsociety.org/-/media/about-us/who-we-are/diversity/women-in-stem-hesa-data-analysis.pdf" target="_blank" rel="noopener"><small>Royal Society</small><strong>Women in STEM</strong><span>An analysis of women academic staff and students in STEM, carried out by Jisc for the Royal Society.</span></a>
         </div>
       </div>
       <div class="section">
@@ -968,7 +979,7 @@ var EVENTS = [
 /* Stories: cover colour can be "blue", "purple" or "teal". body is a list of paragraphs.
    A paragraph starting with "> " becomes a quote. */
 var STORIES = [
-  { id: "rachael-bedford", img: "media/img/88ce410d95f1.jpg", yt: "57cb_3qYPMc", cat: "Notable Alumnae", date: "2026", cover: "purple", video: true, coverText: "Professor Rachael Bedford",
+  { id: "rachael-bedford", img: "media/img/WHEN-Notable-Alumnae-Rachael-Bedford-interview.jpg", yt: "57cb_3qYPMc", cat: "Notable Alumnae", date: "2026", cover: "purple", video: true, coverText: "Professor Rachael Bedford",
     title: "WHEN Notable Alumnae Series: in conversation with Professor Rachael Bedford",
     excerpt: "The first episode of our new video series celebrating women who are leading the fields in STEM.",
     body: ["We have launched a series of video interviews to celebrate women who are leading the fields in STEM.",
@@ -1050,7 +1061,7 @@ var SITE_IMAGES = {
   "team-group": "media/img/17aa866af451.jpg"
 };
 /* How each picture sits in its space: focus point, or "contain" to show it whole (posters). */
-var SITE_POS = { "gallery1": "50% 60%", "gallery2": "50% 25%", "gallery3": "50% 35%", "gallery4": "50% 45%", "gallery5": "50% 32%", "gallery6": "50% 8%", "gallery7": "50% 30%", "band-join": "50% 22%", "hero1": "50% 30%", "band-resources": "72% 8%", "resource-hub": "50% 56%" };
+var SITE_POS = { "band-stories": "45% 50%", "gallery1": "50% 60%", "gallery2": "50% 25%", "gallery3": "50% 35%", "gallery4": "50% 45%", "gallery5": "50% 32%", "gallery6": "50% 8%", "gallery7": "50% 30%", "band-join": "50% 22%", "hero1": "50% 30%", "band-resources": "72% 8%", "resource-hub": "50% 56%" };
 var SITE_FIT = { "band-join": "contain" };
 </script>
 <script>
